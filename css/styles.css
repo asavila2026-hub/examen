@@ -1,0 +1,213 @@
+body{
+    background-color: rgb(113, 195, 223);
+    width: 1340px;
+    height: 2000px;
+}
+#header{
+    position: relative;
+    background-color: green;
+    position:sticky;
+    width: 1340px;
+    height: 200px;
+}
+
+.globo{
+
+  position: fixed;
+  top: 100px;
+  left:1100px;
+  width: 100px;
+  height: 100px;
+  z-index: 1;
+}
+.sol{
+    position: absolute;
+    top: 170px;
+    left: 900px;
+}
+.nube1{
+    position: absolute;
+    top: 200px;
+    left: 200px;
+}
+.nube2{
+    position: absolute;
+    bottom: 150px;
+    left: 900px;
+}
+.nube3{
+    position: absolute;
+    top: 200px;
+    left: 600px;
+}
+.pajaro1{
+    position: absolute;
+    bottom: 50px;
+    left: 450px;
+}
+.pajaro2{
+    position: absolute;
+    bottom: 150px;
+    left: 500px;
+}
+.montana1{
+    position: absolute;
+    top:650px;
+    left:10px;
+}
+.montana2{
+    position: absolute;
+    top:720px;
+    left: 600px;
+}
+.montana3{
+    position: absolute;
+    top:900px;
+    left: 1000px;
+}
+.arbol1{
+    position: absolute;
+    top: 1050px;
+    left: 100px;
+}
+.arbol2{
+    position: absolute;
+    top: 1050px;
+    left: 450px;
+}
+.arbol3{
+    position: absolute;
+    top: 1050px;
+    left: 500px;
+}
+.arbol4{
+    position: absolute;
+    top: 1050px;
+    left: 700px;
+}
+.arbusto1{
+    position: absolute;
+    top: 1250px;
+    left: 200px;
+}
+.arbusto2{
+    position:absolute;
+    top:1270px;
+    left: 470px;
+}
+.casa{
+    position:absolute;
+    top:1250px;
+    left: 350px;
+}
+.edificio{
+    position:absolute;
+    top: 1090px;
+    left: 950px;
+}
+.banco{
+    position:absolute;
+    top: 1390px;
+    left: 680px;
+}
+.cartel{
+    position:absolute;
+    top: 1420px;
+    left:480px;
+}
+.agua{
+    position:absolute;
+    top: 1500px;
+    left: 0px;
+}
+.puente{
+    position:absolute;
+    top: 1400px;
+    left: 0px;
+}
+.calzada{
+    position:absolute;
+    top: 1900px;
+    left: 120px;
+}
+.auto{
+    position:absolute;
+    top: 1800px;
+    left: 680px;
+}
+.bicicleta{
+    position:absolute;
+    top: 1900px;
+    left: 880px;
+}
+.persona{
+    position:absolute;
+    top: 1850px;
+    left: 650px;
+}
+.titulo{
+    position:absolute;
+    top: 10px;
+    left: 180px;
+    color: white;
+}
+.perro{
+    position:absolute;
+    top: 1880px;
+    left: 620px;    
+}
+.semaforo{
+    position:absolute;
+    top: 1890px;
+    left: 200px;    
+}
+.flor1{
+    position:absolute;
+    top: 1900px;
+    left: 1000px;    
+}
+.flor2{
+    position:absolute;
+    top: 1800px;
+    left: 300px;    
+}
+.flor3{
+    position:absolute;
+    top: 1700px;
+    left: 100px;    
+}
+.flor4{
+    position:absolute;
+    top: 1650px;
+    left: 550px;    
+}
+.flor5{
+    position:absolute;
+    top: 1750px;
+    left: 540px;    
+}
+.flor6{
+    position:absolute;
+    top: 1700px;
+    left: 1000px;    
+}
+.poste{
+    position:absolute;
+    top: 1760px;
+    left: 480px;
+    z-index: 1;
+}
+#footer{
+  background-color: green;  
+  width: 1340px;
+  height: 100px;
+  top: 2000px;
+  color: white;
+}
+.container{
+  position: relative;
+  width: 1340px;
+  height: 90px;
+  top: 2000px;
+  background-color: rgb(7, 122, 13);
+}
